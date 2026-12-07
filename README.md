@@ -15,8 +15,6 @@ Software developer. I mostly write Python, C# and TypeScript, and I like buildin
 | --- | --- | :---: |
 | **Mira** | Turkish-speaking desktop AI assistant for Windows: voice, screen reading, 55 tools (windows, files, clipboard, Spotify, reminders).<br>`Python` `FastAPI` `React` `SQLite` | ![active](https://img.shields.io/badge/-active-2ea043?style=flat-square) |
 | **StreakRun** | Local-first Android running app with streaks, XP and rest days that don't break your streak.<br>`Expo` `React Native` `TypeScript` `MapLibre` | ![active](https://img.shields.io/badge/-active-2ea043?style=flat-square) |
-| **RITM** | Coached interval runs with optional Turkish voice cues, Health Connect / HealthKit.<br>`Expo` `React Native` `TypeScript` | ![active](https://img.shields.io/badge/-active-2ea043?style=flat-square) |
-| **Beynim** | Source-linked, Git-synced memory shared between Claude Code and Codex.<br>`Python` `Markdown` `Git` | ![active](https://img.shields.io/badge/-active-2ea043?style=flat-square) |
 | [**Network Interface Monitor**](https://github.com/KaizenDew/Network-Interface-Monitoring-Script) | Logs network interface stats (IP, netmask) into SQLite. Runs on WSL / Ubuntu.<br>`Python` `SQLite` | ![public](https://img.shields.io/badge/-public-0969da?style=flat-square) |
 
 <sub>Only the network monitor is public for now. The rest live in private repositories.</sub>
