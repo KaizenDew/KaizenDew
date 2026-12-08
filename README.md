@@ -13,11 +13,11 @@ Software developer. I mostly write Python, C# and TypeScript, and I like buildin
 
 | Project | What it is | Status |
 | --- | --- | :---: |
-| **Mira** | Turkish-speaking desktop AI assistant for Windows: voice, screen reading, 55 tools (windows, files, clipboard, Spotify, reminders).<br>`Python` `FastAPI` `React` `SQLite` | ![active](https://img.shields.io/badge/-active-2ea043?style=flat-square) |
+| [**Mira**](https://github.com/KaizenDew/mira) | Voice-first desktop AI assistant for Windows, Turkish or English: talks back, sees the screen, 100+ tools (apps, files, Gmail, Calendar, Spotify, memory) and an Android app that turns the phone into a remote. Works with free Gemini or a local model; keys and memory are encrypted on disk. [Latest: 0.9.1-beta](https://github.com/KaizenDew/mira/releases/latest)<br>`Python` `FastAPI` `React` `SQLite` `Kotlin` | ![beta](https://img.shields.io/badge/-public%20beta-0969da?style=flat-square) |
 | **StreakRun** | Local-first Android running app with streaks, XP and rest days that don't break your streak.<br>`Expo` `React Native` `TypeScript` `MapLibre` | ![active](https://img.shields.io/badge/-active-2ea043?style=flat-square) |
 | [**Network Interface Monitor**](https://github.com/KaizenDew/Network-Interface-Monitoring-Script) | Logs network interface stats (IP, netmask) into SQLite. Runs on WSL / Ubuntu.<br>`Python` `SQLite` | ![public](https://img.shields.io/badge/-public-0969da?style=flat-square) |
 
-<sub>Only the network monitor is public for now. The rest live in private repositories.</sub>
+<sub>Mira and the network monitor are public. StreakRun lives in a private repository for now.</sub>
 
 ## How I work
 
